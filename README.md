@@ -1,6 +1,6 @@
-![Alexandr Ilinskii — Data science and product engineering](header.svg)
+![Alexandr Ilinskii — ML Engineer · On-device AI](header.svg)
 
-I build tools that help people make decisions. My work spans product analytics, machine learning and software engineering.
+I’m an **ML Engineer** working on natural language processing and on-device inference. I build applications that can understand text and speech while keeping personal data on the device.
 
 ## Current project
 
@@ -14,8 +14,8 @@ One design choice matters most to me here. A language model can suggest a shorte
 
 | Area | Focus |
 | --- | --- |
-| Product analytics | SQL, segmentation, experiment design and A/B testing |
-| Applied ML | Natural language processing and on-device inference |
+| ML engineering | Language models, speech recognition and inference on mobile devices |
+| Evaluation | Bilingual test cases, edge cases and regression testing |
 | Software | Adaptive Android interfaces, local storage and offline web apps |
 
 I graduated with distinction in Software Engineering from Ural Federal University in 2023.
